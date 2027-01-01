@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Compute Gini Impurity for a Split](https://www.tensortonic.com/problems/gini-impurity?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute weighted Gini impurity for a candidate decision-tree split from the class labels on both sides. |
 | [Compute Information Gain for a Split](https://www.tensortonic.com/problems/information-gain?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute information gain for a decision-tree split from parent entropy and weighted child entropies. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 
