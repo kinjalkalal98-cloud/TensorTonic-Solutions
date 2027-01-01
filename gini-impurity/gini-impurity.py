@@ -1,7 +1,7 @@
 import numpy as np
 
 def gini(labels):
-    if len(labels) == 0:                  # empty child has impurity 0
+    if len(labels) == 0:                  
         return 0.0
     _, counts = np.unique(labels, return_counts=True)
     p = counts / counts.sum()             # class proportions
